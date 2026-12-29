@@ -418,8 +418,9 @@ export function walk(R) {
         capsuleUniforms.uB.value[k].set(b.x, b.y, b.z, rb);
         k++;
       },
-      pelvis = C.clone().addScaledVector(bodyForward, -0.1);
-    pelvis.y -= 0.93;
+      // Anchor the torso and pack to the legs. A fixed standing offset puts
+      // the waist 24 cm ahead of the hips while the climber leans forward.
+      pelvis = feet[0].hip.clone().lerp(feet[1].hip, 0.5);
     const neck = C.clone().addScaledVector(bodyForward, -0.09);
     neck.y -= 0.24;
     const shoulder = (cc) =>
