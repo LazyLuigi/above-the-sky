@@ -1,0 +1,22 @@
+{
+  "name": "above-the-sky",
+  "version": "1.1.0",
+  "description": "An interactive first-person mountain film built in Three.js, with a browser-based MP4 exporter.",
+  "type": "module",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "author": "LazyLuigi (@theLazyLuigi)",
+  "scripts": {
+    "start": "node server.mjs",
+    "phone": "node server.mjs --lan",
+    "video": "node server.mjs --video",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/LazyLuigi/above-the-sky.git"
+  }
+}
